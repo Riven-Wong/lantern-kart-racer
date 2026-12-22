@@ -1,0 +1,23 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #10182e; }
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #f6ead2;
+}
+#wrap { width: min(1280px, 100vw); }
+canvas {
+  display: block;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+  cursor: pointer;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #1d3a2a;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, .55);
+}
+#fallback { display: none; text-align: center; }
